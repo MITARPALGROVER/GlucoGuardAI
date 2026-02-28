@@ -1,0 +1,2 @@
+'\"C:\Users\mitar\Desktop\Projects\Hackathon\gdg-praxis\server\venv\Scripts\pip.exe\"' is not recognized as an internal or external command,
+operable program or batch file.

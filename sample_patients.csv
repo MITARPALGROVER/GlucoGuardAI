@@ -1,0 +1,21 @@
+name,gender,age,smoking_history,hypertension,heart_disease,bmi,hba1c_level,blood_glucose_level
+Sarah Johnson,F,52,former,1,0,31.2,6.8,145
+Michael Chen,M,61,never,1,1,27.5,7.4,178
+Priya Patel,F,45,never,0,0,24.8,5.9,112
+James Wilson,M,58,current,1,0,33.7,8.1,198
+Emily Rodriguez,F,49,never,0,0,22.3,5.6,101
+Robert Kim,M,67,former,1,1,29.1,7.9,185
+Aisha Mohammed,F,54,never,1,0,30.5,7.2,162
+David Thompson,M,72,former,1,1,26.8,8.6,210
+Linda Garcia,F,43,never,0,0,23.4,5.4,98
+William Nguyen,M,65,current,1,1,35.1,9.2,230
+Fatima Al-Hassan,F,57,never,1,0,28.9,7.0,155
+Thomas Brown,M,50,former,0,0,25.6,6.1,118
+Maria Santos,F,63,never,1,0,32.4,7.7,175
+Kevin Lee,M,39,never,0,0,21.9,5.3,94
+Nora Williams,F,71,former,1,1,27.3,8.4,205
+George Osei,M,55,current,1,0,34.2,8.8,220
+Hannah Park,F,47,never,0,0,23.1,5.7,108
+Carlos Rivera,M,60,former,1,0,30.8,7.5,168
+Zainab Iqbal,F,44,never,0,0,22.7,5.5,103
+Samuel Adeyemi,M,68,current,1,1,36.0,9.5,240
